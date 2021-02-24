@@ -50,3 +50,4 @@ V
     }
 }
 ```
+[item_definition]: https://github.com/zcaliptium/gdinv/wiki/Item-Definition
