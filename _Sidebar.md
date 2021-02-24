@@ -16,4 +16,4 @@
 [item_db]: https://github.com/zcaliptium/gdinv/wiki/Item-Database
 [item_stack]: https://github.com/zcaliptium/gdinv/wiki/Item-Stack
 
-[inventory]: https://github.com/zcaliptium/gddlg/wiki/Inventory
+[inventory]: https://github.com/zcaliptium/gdinv/wiki/Inventory
