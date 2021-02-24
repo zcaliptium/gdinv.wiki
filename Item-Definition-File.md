@@ -11,20 +11,24 @@ V
      ... each attribute (can be any json type) ...
 ```
 
-### Example 1 - Weapon
+### Example 1 - Melee Weapon
+**That's only example that represents how You can organize data for your game.**
 ```json
 {
     "id": "knife",
     "attributes": {
         "maxStackSize": 1,
-        "type": "weapon",
-        "minDamage": 1,
-        "maxDamage": 2
+        "type": "melee_weapon",
+        "meleeDamage": {
+          "min": 1,
+          "max": 2
+        }
     }
 }
 ```
 
 ### Example 2 - Consumable items
+**That's only example that represents how You can organize data for your game.**
 ```json
 {
     "id": "medkit_1",
