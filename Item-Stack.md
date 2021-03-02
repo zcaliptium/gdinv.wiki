@@ -3,7 +3,7 @@ File: ``GDInv_ItemStack.gd``
 ## Description
 Item instance inside of some sort of inventory.
 That has such fields:
- - Stack Size
+ - Stack Size (int)
  - Item (Reference)
  - Capabilities (Dictionary)
  
