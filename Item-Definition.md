@@ -5,7 +5,7 @@ Some kind of item template. All of these templates stored at [Item Database][ite
 
 It has such fields:
  - Identifier (String);
- - Max Stack Size
+ - Max Stack Size (int)
  - Attributes (Dictionary).
 
 ### Identifier
