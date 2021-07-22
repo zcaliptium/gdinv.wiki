@@ -7,7 +7,8 @@
     - Go to ``Project Settings -> General``.
     - Find ``Plugin Settings -> Gdinv``.
     - Add path. For example: ``res://assets/data/items/``
-5. Congrats! You can use it. Feel free to integrate into your mechanics.
+5. The ``GDInv_ItemDB`` singleton should automatically appear at ``Project Settings -> Autoload``. It should be present to run the plugin!
+6. Congrats! You can use it. Feel free to integrate into your mechanics.
 
 ### Also
 See [Item Definition File][item_definition_file] for example of JSON config.
